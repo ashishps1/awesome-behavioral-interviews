@@ -943,6 +943,7 @@ I am excited about the opportunity to bring my diverse skill set, passion for te
 
 ## Other Resources
 - [Amazon Leadership principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
+- [Tivrin Open-Source STAR+Metrics Interview Frameworks & ATS Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates) - 90-second STAR+M answer matrix, 12 universal behavioral prompts, 30-60-90 day plan, counter-offer negotiation scripts, and interactive [Interview Prep Coach](https://tivrin.com/tools/interview-prep).
 
 ---
 
