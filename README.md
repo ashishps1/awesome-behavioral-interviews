@@ -943,6 +943,7 @@ I am excited about the opportunity to bring my diverse skill set, passion for te
 
 ## Other Resources
 - [Amazon Leadership principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
+- [RoleDrill Behavioral Rubrics & Free Voice Diagnostic](https://roledrill.vespori.com/guides) - Zero-login Amazon L6, Meta E5/E6, Google L5, Staff, and EM behavioral rubrics with spoken ownership and pacing analysis
 
 ---
 
