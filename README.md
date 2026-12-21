@@ -943,6 +943,7 @@ I am excited about the opportunity to bring my diverse skill set, passion for te
 
 ## Other Resources
 - [Amazon Leadership principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
+- [How to Explain a Project in an Interview (Free Guide)](https://offerwoo.com/en/blog/project-story/) — Structured framework for turning engineering projects into concise behavioral stories (no signup required).
 
 ---
 
