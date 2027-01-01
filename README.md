@@ -943,6 +943,7 @@ I am excited about the opportunity to bring my diverse skill set, passion for te
 
 ## Other Resources
 - [Amazon Leadership principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
+- [Road to Offer Behavioral & PEI Interview Practice](https://www.roadtooffer.com/behavioral-interview-practice) - Structured STAR and McKinsey PEI behavioral interview guides and free interactive practice prompts.
 
 ---
 
