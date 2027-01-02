@@ -943,6 +943,7 @@ I am excited about the opportunity to bring my diverse skill set, passion for te
 
 ## Other Resources
 - [Amazon Leadership principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles)
+- [Interview Prep Resources](https://github.com/clozo-ai/interview-prep-resources) - Free open repo of behavioural answer scripts (tell me about a time you disagreed, missed a deadline, got bad news) plus system design breakdowns; maintained by Interview Clozo.
 
 ---
 
